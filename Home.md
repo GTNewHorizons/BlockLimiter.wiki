@@ -7,7 +7,7 @@ It can be managed while the Server is running, no restart is required. You can d
 
 # The requirements
 * Forge: 1291 or higher
-* YAMCore: 0.3 or higher
+* [YAMCore](https://github.com/Namikon/yamcl): 0.3 or higher
 
 # The commands
 There is only one command:
