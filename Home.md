@@ -6,8 +6,8 @@ There's no difference.
 It can be managed while the Server is running, no restart is required. You can define one or more DimensionIDs, or prevent the Block from being placed at all
 
 # The requirements
-Forge: 1291 or higher
-YAMCore: 0.3 or higher
+* Forge: 1291 or higher
+* YAMCore: 0.3 or higher
 
 # The commands
 There is only one command:
